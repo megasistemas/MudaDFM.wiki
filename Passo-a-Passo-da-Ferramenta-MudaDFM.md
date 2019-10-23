@@ -124,6 +124,7 @@ Um clique duplo sobre o arquivo da lista faz a ferramenta carregar o conteúdo d
 # Scripts
 
 Nesta opção são apresentados os scripts utilizados para alterações em propriedades de componentes:
+
 ![](https://i.screenshot.net/62n44u0)
 
 **Passos**
