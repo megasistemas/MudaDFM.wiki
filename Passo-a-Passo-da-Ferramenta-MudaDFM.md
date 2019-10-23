@@ -2,7 +2,7 @@
 
 A ferramenta MudaDFM tem a finalidade de ajudar os desenvolvedores durante o processo de migração dos componentes para o novo padrão proposto pelo Projeto UX/UI que passa a utilizar a biblioteca de componentes da DevExpress como referência.
 
-# Quando deve-se utilizar a ferramenta MudaDFM ?
+# Quando devo utilizar a ferramenta MudaDFM ?
 
 A mesma pode ser utilizada em diversas situações:
 
