@@ -149,9 +149,13 @@ A ferramenta irá verificar se os objetos declarados no DFM possuem Início (obj
 
 1. No campo "Arquivo dfm:" digite o nome completo do arquivo que deseja verificar ou utilize o botão "..." para abrir a janela de seleção de arquivo.
 2. Clique no botão "Checa integridade" e aguarde o resultado da análise:
+
     * Quando encontra problemas no DFM é apresentado a linha e o problema identificado (Falta do "End" ou "Objeto duplicado")
+
     ![](https://i.screenshot.net/0e2dds4)
+
     * Quando o DFM não apresenta problemas
+
     ![](https://i.screenshot.net/xnyjjb0)
 
 # É possível alterar a ferramenta ?
